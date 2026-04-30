@@ -1,15 +1,16 @@
-*$py.class
-
-# Окружение (ваша виртуальная среда)
-venv/
-env/
-djvenv_scraper/
-
-
-
-# Настройки IDE
+# Настройки PyCharm (IDE)
 .idea/
+*.iml
+*.iws
+
+# Если вдруг будете использовать VS Code
 .vscode/
 
-# Статика (если будет собираться)
-staticfiles/
+# Python кэш (напоминаю на всякий случай)
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+djvenv_scraper/
+venv/
+env/
