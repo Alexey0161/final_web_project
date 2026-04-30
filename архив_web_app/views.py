@@ -17,7 +17,7 @@ def index(request):
         # Если фильтр не задан, показываем все записи
         table = Web_app.objects.all()
 
-    return render(request, 'web_app/index.html', {
+    return render(request, 'архив_web_app/index.html', {
         'table': table,
         'ticker_filter': ticker_filter
     })
@@ -46,7 +46,7 @@ def index_1(request):
         print(avg_prices_list[index_limit])
         print(top_threshold)
 
-    return render(request, 'web_app/index_1.html', {
+    return render(request, 'архив_web_app/index_1.html', {
         'avg_prices': avg_prices_list,
         'top_threshold': top_threshold  # Передаем порог в шаблон
     })
