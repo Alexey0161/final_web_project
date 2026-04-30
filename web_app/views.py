@@ -41,10 +41,8 @@ def index_1(request):
     top_threshold = 0
     if avg_prices_list:
         index_limit = min(len(avg_prices_list), 4) - 1
-        top_threshold = avg_prices_list[index_limit]['avg_price']
-        print(avg_prices_list)
-        print(avg_prices_list[index_limit])
-        print(top_threshold)
+        top_threshold = avg_prices_list[index_limit]['avg_price'] # находим порог значения цены 4-ой монеты по убыванию
+
 
     return render(request, 'web_app/index_1.html', {
         'avg_prices': avg_prices_list,
