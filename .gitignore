@@ -1,0 +1,15 @@
+*$py.class
+
+# Окружение (ваша виртуальная среда)
+venv/
+env/
+djvenv_scraper/
+
+
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Статика (если будет собираться)
+staticfiles/
