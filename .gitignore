@@ -1,0 +1,16 @@
+# Настройки PyCharm (IDE)
+.idea/
+*.iml
+*.iws
+
+# Если вдруг будете использовать VS Code
+.vscode/
+
+# Python кэш (напоминаю на всякий случай)
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+djvenv_scraper/
+venv/
+env/
