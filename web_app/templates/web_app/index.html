@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Все замеры цен</title>
+    {% load static %}  <!-- Загружаем тег static для работы со статическими файлами -->
+    <link rel="stylesheet" type="text/css" href="{% static 'css/styles.css' %}">  <!-- Подключаем CSS -->
+</head>
+<body>
+    <h1>Все замеры цен криптовалют</h1>
+
+    <!-- Форма фильтрации на главной странице -->
+    <form method="get" action="{% url 'index' %}">
+        <label for="ticker">Фильтр по тикеру:</label>
+        <input type="text" id="ticker" name="ticker"
+               value="{{ ticker_filter }}"
+               placeholder="Например: BTC, ETH">
+
+        <button type="submit">Найти</button>
+        <button type="reset">Очистить</button>
+    </form>
+
+    <!-- Кнопка перехода к средним ценам -->
+    <a href="{% url 'index_1' %}">
+        <button>Показать средние цены</button>
+    </a>
+
+    <hr>
+
+    <table border="1">
+        <thead>
+            <tr>
+                 <th>Криптовалюта</th>
+                <th>Тикер</th>
+                <th>Цена</th>
+                <th>Дата</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in table %}
+            <tr>
+                <td>{{ item.coin_name }}</td>
+                <td>{{ item.coin_ticker }}</td>
+                <td>{{ item.price }}</td>
+                <td>{{ item.date_checked }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
