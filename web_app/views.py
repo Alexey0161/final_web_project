@@ -33,7 +33,7 @@ def index_1(request):
         avg_price=Avg('price_decimal')
     ).order_by('-avg_price')  # Сортируем от большего к меньшему для  поиска ТОПа
 
-    # Превращаем QuerySet в список
+    # Преобразуем QuerySet в список
     avg_prices_list = list(avg_prices_query)
 
     # 2. Находим порог цены для ТОП-4
