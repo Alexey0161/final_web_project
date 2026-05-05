@@ -55,7 +55,7 @@ ROOT_URLCONF = 'final_web_project.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [BASE_DIR / 'templates'],
+        'DIRS': [BASE_DIR / 'final_web_project/архив_templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -71,19 +71,12 @@ TEMPLATES = [
 WSGI_APPLICATION = 'final_web_project.wsgi.application'
 
 
-# Database
-# https://docs.djangoproject.com/en/4.2/ref/settings/#databases
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'scraper_data_v2.db',
     }
 }
-
-
-# Password validation
-# https://docs.djangoproject.com/en/4.2/ref/settings/#auth-password-validators
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -101,9 +94,6 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 
-# Internationalization
-# https://docs.djangoproject.com/en/4.2/topics/i18n/
-
 LANGUAGE_CODE = 'en-us'
 
 TIME_ZONE = 'UTC'
@@ -115,7 +105,7 @@ USE_TZ = True
 
 ### Работающий вариант
 
-STATIC_URL = '/static/'
+STATIC_URL = '/архив_static/'
 
 STATICFILES_DIRS = [
     BASE_DIR / "static",
@@ -123,9 +113,5 @@ STATICFILES_DIRS = [
 STATIC_ROOT = BASE_DIR / "staticfiles"
 
 
-### новый вариант
-# STATIC_URL = '/static/'
-# STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]  # путь к папке со статикой
-# STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')  # для сбора статики
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

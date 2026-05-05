@@ -11,6 +11,5 @@ class Web_app(models.Model):
     class Meta:
         managed = False  # Задаем параметр
         db_table = 'scrap'  # Указываем имя  таблицы
-        verbose_name = 'Пользователь'
         ordering = ['-id']
 
