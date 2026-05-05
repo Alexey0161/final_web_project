@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
+    {% load static %}  <!-- Загружаем тег static для работы со статическими файлами -->
+    <link rel="stylesheet" type="text/css" href="{% static 'css/styles.css' %}">  <!-- Подключаем CSS -->
+
     <title>Средние цены криптовалют</title>
 </head>
 <body>

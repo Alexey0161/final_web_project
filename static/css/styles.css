@@ -1,0 +1,51 @@
+/* Базовые настройки страницы */
+body {
+    background-color: #f0f8ff; /* Ваш нежно-голубой фон */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 20px;
+}
+
+/* Стили для таблицы */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #333671; /* Темно-синий заголовок */
+    color: white;
+}
+
+/* Магия для кнопок */
+button {
+    background-color: #333671; /* Цвет в тон заголовкам */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s; /* Плавная смена цвета */
+}
+
+button:hover {
+    background-color: #4b4e91; /* светлее при наведении */
+}
+
+/* Кнопка "Очистить" */
+button[type="reset"] {
+    background-color: #999;
+}
+
+button[type="reset"]:hover {
+    background-color: #777;
+}
